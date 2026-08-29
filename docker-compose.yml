@@ -1,0 +1,14 @@
+services:
+  cinegraph:
+    build: .
+    image: cinegraph:latest
+    ports:
+      - "8000:8000"
+    environment:
+      # Optional: docker compose reads .env from the project root automatically.
+      OMDB_API_KEY: ${OMDB_API_KEY:-4967b249}
+    volumes:
+      # Keep live ratings and trained artifacts across container restarts.
+      - ./data:/app/data
+      - ./artifacts:/app/artifacts
+    restart: unless-stopped

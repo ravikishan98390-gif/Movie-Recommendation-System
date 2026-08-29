@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+data/*.csv
+data/.source
+data/app.db
+artifacts/*.pkl
+artifacts/metrics.json
+artifacts/plots/*.png
+.pytest_cache/
+.ipynb_checkpoints/
+
+data/imdb/
+data/omdb_cache.json

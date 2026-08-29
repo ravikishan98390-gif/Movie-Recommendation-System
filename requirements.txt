@@ -1,0 +1,24 @@
+# Core data + modelling
+pandas==3.0.2
+numpy==2.4.4
+scipy==1.17.1
+scikit-learn==1.8.0
+rapidfuzz==3.14.5
+
+# API
+fastapi==0.141.1
+uvicorn[standard]==0.52.4
+pydantic==2.13.5
+
+# Optional enrichment + config
+python-dotenv==1.2.2
+httpx==0.28.1
+
+# Evaluation plots
+matplotlib==3.10.8
+
+# Tests
+pytest==9.1.1
+
+# No surprise / lightfm / implicit: every recommender model here is written
+# from pandas, numpy, scipy and scikit-learn primitives.
